@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/parinita1005/DSA.py/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/parinita1005/DSA.py/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/parinita1005/DSA.py/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/parinita1005/DSA.py/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/parinita1005/DSA.py/tree/master/0054-spiral-matrix) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/parinita1005/DSA.py/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/parinita1005/DSA.py/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/parinita1005/DSA.py/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/parinita1005/DSA.py/tree/master/0242-valid-anagram) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/parinita1005/DSA.py/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/parinita1005/DSA.py/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/parinita1005/DSA.py/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/parinita1005/DSA.py/tree/master/0344-reverse-string) |
